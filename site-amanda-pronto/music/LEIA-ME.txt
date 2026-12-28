@@ -1,0 +1,3 @@
+Coloque aqui o arquivo de musica do casal com o nome: nossa-musica.mp3
+Depois rode: python scripts/process_photos.py e npm run build (ou peca ao assistente para atualizar).
+O site NUNCA toca musica automaticamente antes da Amanda tocar no botao.

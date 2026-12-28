@@ -1,0 +1,276 @@
+[
+  {
+    "id": "p01",
+    "num": 1,
+    "src": "photos/photo-01.webp",
+    "thumb": "photos/thumbs/thumb-01.webp",
+    "square": "photos/square-01.webp",
+    "origW": 898,
+    "origH": 1598,
+    "aspect": 0.562,
+    "orient": "portrait",
+    "faces": [],
+    "faceCount": 0,
+    "topBarBrightness": 140.8,
+    "botBarBrightness": 40.7,
+    "meanBrightness": 116.8
+  },
+  {
+    "id": "p02",
+    "num": 2,
+    "src": "photos/photo-02.webp",
+    "thumb": "photos/thumbs/thumb-02.webp",
+    "square": "photos/square-02.webp",
+    "origW": 1600,
+    "origH": 900,
+    "aspect": 1.778,
+    "orient": "landscape",
+    "faces": [
+      {
+        "x": 0.202,
+        "y": 0.043,
+        "w": 0.211,
+        "h": 0.446,
+        "score": 0.905
+      },
+      {
+        "x": 0.52,
+        "y": 0.189,
+        "w": 0.081,
+        "h": 0.162,
+        "score": 0.749
+      }
+    ],
+    "faceCount": 2,
+    "topBarBrightness": 7.5,
+    "botBarBrightness": 84.5,
+    "meanBrightness": 54.1
+  },
+  {
+    "id": "p03",
+    "num": 3,
+    "src": "photos/photo-03.webp",
+    "thumb": "photos/thumbs/thumb-03.webp",
+    "square": "photos/square-03.webp",
+    "origW": 1080,
+    "origH": 1920,
+    "aspect": 0.562,
+    "orient": "portrait",
+    "faces": [
+      {
+        "x": 0.179,
+        "y": 0.3,
+        "w": 0.137,
+        "h": 0.095,
+        "score": 0.923
+      },
+      {
+        "x": 0.227,
+        "y": 0.209,
+        "w": 0.12,
+        "h": 0.096,
+        "score": 0.832
+      }
+    ],
+    "faceCount": 2,
+    "topBarBrightness": 155.6,
+    "botBarBrightness": 64.2,
+    "meanBrightness": 100.4
+  },
+  {
+    "id": "p04",
+    "num": 4,
+    "src": "photos/photo-04.webp",
+    "thumb": "photos/thumbs/thumb-04.webp",
+    "square": "photos/square-04.webp",
+    "origW": 1600,
+    "origH": 1600,
+    "aspect": 1.0,
+    "orient": "square",
+    "faces": [
+      {
+        "x": 0.364,
+        "y": 0.323,
+        "w": 0.166,
+        "h": 0.217,
+        "score": 0.912
+      },
+      {
+        "x": 0.463,
+        "y": 0.122,
+        "w": 0.153,
+        "h": 0.202,
+        "score": 0.592
+      }
+    ],
+    "faceCount": 2,
+    "topBarBrightness": 162.4,
+    "botBarBrightness": 71.2,
+    "meanBrightness": 108.5
+  },
+  {
+    "id": "p05",
+    "num": 5,
+    "src": "photos/photo-05.webp",
+    "thumb": "photos/thumbs/thumb-05.webp",
+    "square": "photos/square-05.webp",
+    "origW": 1200,
+    "origH": 1600,
+    "aspect": 0.75,
+    "orient": "portrait",
+    "faces": [
+      {
+        "x": 0.3,
+        "y": 0.466,
+        "w": 0.33,
+        "h": 0.323,
+        "score": 0.894
+      },
+      {
+        "x": 0.423,
+        "y": 0.03,
+        "w": 0.262,
+        "h": 0.213,
+        "score": 0.697
+      }
+    ],
+    "faceCount": 2,
+    "topBarBrightness": 60.4,
+    "botBarBrightness": 14.7,
+    "meanBrightness": 27.8
+  },
+  {
+    "id": "p06",
+    "num": 6,
+    "src": "photos/photo-06.webp",
+    "thumb": "photos/thumbs/thumb-06.webp",
+    "square": "photos/square-06.webp",
+    "origW": 720,
+    "origH": 1280,
+    "aspect": 0.562,
+    "orient": "portrait",
+    "faces": [
+      {
+        "x": 0.36,
+        "y": 0.349,
+        "w": 0.396,
+        "h": 0.242,
+        "score": 0.763
+      },
+      {
+        "x": 0.309,
+        "y": 0.574,
+        "w": 0.441,
+        "h": 0.297,
+        "score": 0.707
+      }
+    ],
+    "faceCount": 2,
+    "topBarBrightness": 177.6,
+    "botBarBrightness": 208.7,
+    "meanBrightness": 148.8
+  },
+  {
+    "id": "p07",
+    "num": 7,
+    "src": "photos/photo-07.webp",
+    "thumb": "photos/thumbs/thumb-07.webp",
+    "square": "photos/square-07.webp",
+    "origW": 1199,
+    "origH": 1599,
+    "aspect": 0.75,
+    "orient": "portrait",
+    "faces": [
+      {
+        "x": 0.606,
+        "y": 0.371,
+        "w": 0.381,
+        "h": 0.356,
+        "score": 0.833
+      }
+    ],
+    "faceCount": 1,
+    "topBarBrightness": 47.1,
+    "botBarBrightness": 15.9,
+    "meanBrightness": 40.0
+  },
+  {
+    "id": "p08",
+    "num": 8,
+    "src": "photos/photo-08.webp",
+    "thumb": "photos/thumbs/thumb-08.webp",
+    "square": "photos/square-08.webp",
+    "origW": 900,
+    "origH": 1600,
+    "aspect": 0.562,
+    "orient": "portrait",
+    "faces": [
+      {
+        "x": 0.204,
+        "y": 0.367,
+        "w": 0.311,
+        "h": 0.24,
+        "score": 0.873
+      }
+    ],
+    "faceCount": 1,
+    "topBarBrightness": 126.6,
+    "botBarBrightness": 133.9,
+    "meanBrightness": 121.0
+  },
+  {
+    "id": "p09",
+    "num": 9,
+    "src": "photos/photo-09.webp",
+    "thumb": "photos/thumbs/thumb-09.webp",
+    "square": "photos/square-09.webp",
+    "origW": 1199,
+    "origH": 1599,
+    "aspect": 0.75,
+    "orient": "portrait",
+    "faces": [
+      {
+        "x": 0.168,
+        "y": -0.039,
+        "w": 0.54,
+        "h": 0.455,
+        "score": 0.675
+      }
+    ],
+    "faceCount": 1,
+    "topBarBrightness": 117.0,
+    "botBarBrightness": 98.3,
+    "meanBrightness": 98.1
+  },
+  {
+    "id": "p10",
+    "num": 10,
+    "src": "photos/photo-10.webp",
+    "thumb": "photos/thumbs/thumb-10.webp",
+    "square": "photos/square-10.webp",
+    "origW": 1199,
+    "origH": 1599,
+    "aspect": 0.75,
+    "orient": "portrait",
+    "faces": [
+      {
+        "x": 0.75,
+        "y": 0.172,
+        "w": 0.271,
+        "h": 0.315,
+        "score": 0.799
+      },
+      {
+        "x": -0.006,
+        "y": 0.305,
+        "w": 0.293,
+        "h": 0.318,
+        "score": 0.615
+      }
+    ],
+    "faceCount": 2,
+    "topBarBrightness": 132.4,
+    "botBarBrightness": 88.4,
+    "meanBrightness": 121.4
+  }
+]
